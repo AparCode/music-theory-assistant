@@ -13,12 +13,12 @@
 
 # 🎵 Music Theory Agent
 
-Music Theory Agent is a voice assistant you can talk to about music theory. You ask it out loud about scales, chords, progressions or melody ideas, and it talks back like a tutor and songwriting buddy. I built it as a personal project between June and August 2026 using [AssemblyAI's Voice Agent API](https://www.assemblyai.com/docs/voice-agents/voice-agent-api/overview).
+Music Theory Agent is a voice assistant you can talk to about music theory. You ask it out loud about scales, chords, progressions or melody ideas, and it talks back like a tutor and songwriting buddy. I built it in June 2026 for a hackathon with a one-hour time limit, using [AssemblyAI's Voice Agent API](https://www.assemblyai.com/docs/voice-agents/voice-agent-api/overview). The hackathon required us to build with Claude, so Claude helped write the code.
 
-It started as a desktop app (Python + Tkinter) assisted by Claude and AssemblyAI's Voice Agent API, and then I moved it to the browser so anyone could try it without installing anything. The web version runs on GitHub Pages, and a tiny FastAPI backend hands out short-lived tokens so my API key never ends up in the browser.
+It started as a desktop app (Python + Tkinter), and then I moved it to the browser so anyone could try it without installing anything. The web version runs on GitHub Pages, and a tiny FastAPI backend hands out short-lived tokens so my API key never ends up in the browser.
 
 > [!NOTE]
-> This is a work in progress. The voice pipeline is written, but I haven't confirmed a full end-to-end voice conversation on the current version, and typed chat is still a placeholder. See [Limitations](#limitations) for details.
+> This is a hackathon prototype, not an ongoing project. Apart from one debugging fix in August 2026, I haven't worked on it since June. The voice pipeline is written, but I haven't confirmed a full end-to-end voice conversation on the current version, and typed chat is still a placeholder. See [Limitations](#limitations) for details.
 
 ## Contents
 
@@ -31,7 +31,7 @@ It started as a desktop app (Python + Tkinter) assisted by Claude and AssemblyAI
 - [Deploying Your Own Copy](#deploying-your-own-copy)
 - [Testing](#testing)
 - [Project Structure](#project-structure)
-- [Future Work](#future-work)
+- [Ideas for Future Work](#ideas-for-future-work)
 - [Author](#author)
 - [Acknowledgments](#acknowledgments)
 - [License](#license)
@@ -49,7 +49,8 @@ This is the web UI in its idle state, before a session starts. You click the mic
 - **Voice AI:** AssemblyAI Voice Agent API (speech recognition, turn detection, the agent's reply and text-to-speech in one WebSocket session)
 - **Backend:** Python, FastAPI, Uvicorn, HTTPX (hosted on Render)
 - **Web App:** HTML, CSS, JavaScript, Web Audio API (hosted on GitHub Pages)
-- **Desktop App:** Python, Tkinter, sounddevice, NumPy, websockets, python-dotenv, Claude
+- **Desktop App:** Python, Tkinter, sounddevice, NumPy, websockets, python-dotenv
+- **AI Assistance:** Claude (required by the hackathon)
 - **Testing:** pytest, GitHub Actions
 
 ## How It Works
@@ -222,7 +223,7 @@ music-theory-assistant/
 └── .env.example           # Template for your API key
 ```
 
-## Future Work
+## Ideas for Future Work
 
 - Confirm and record a full voice conversation on the deployed version.
 - Send typed messages to the agent instead of showing a placeholder reply.
