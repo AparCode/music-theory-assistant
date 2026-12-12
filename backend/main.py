@@ -20,7 +20,6 @@ from fastapi.middleware.cors import CORSMiddleware
 app = FastAPI()
 
 # Allow requests from GitHub Pages and localhost for local dev.
-# Replace YOUR_GITHUB_USERNAME with your actual GitHub username.
 ALLOWED_ORIGINS = [
     "https://aparcode.github.io",
     "http://localhost:3000",

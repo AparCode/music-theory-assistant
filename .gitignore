@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 *.pyo
 .DS_Store
+
+# Virtual environments and tooling
+.venv/
+venv/
+.vscode/
+.pytest_cache/

@@ -1,0 +1,5 @@
+# Desktop app (gui.py, agent.py, audio.py)
+websockets==17.4
+sounddevice==0.5.6
+numpy==2.5.5
+python-dotenv==1.2.4
